@@ -1,0 +1,41 @@
+name: NomePermanente
+version: 2.0.0
+main: br.com.nomepermanente.NomePermanente
+api-version: '1.20'
+description: Sistema completo de /registrar, /login e escolha de nome permanente com confirmacao tripla.
+commands:
+  registrar:
+    description: Registra sua conta no servidor pela primeira vez.
+    aliases: [register]
+    usage: /registrar <senha> <senha>
+  login:
+    description: Faz login na sua conta do servidor.
+    usage: /login <senha>
+  nome:
+    description: Escolhe seu nome permanente de exibicao.
+    usage: /nome <SeuNome>
+  nomeetapa2:
+    description: Segunda etapa de confirmacao do nome permanente.
+    usage: /nomeetapa2
+  nomeconfirmar:
+    description: Confirmacao final do nome permanente.
+    usage: /nomeconfirmar
+  nomenegar:
+    description: Cancela a confirmacao e permite escolher outro nome.
+    usage: /nomenegar
+  nomereset:
+    description: Reseta o nome permanente de um jogador (Admin).
+    usage: /nomereset <jogador>
+    permission: nomepermanente.admin
+  loginreset:
+    description: Reseta a senha registrada de um jogador (Admin).
+    usage: /loginreset <jogador>
+    permission: nomepermanente.admin
+  authreload:
+    description: Recarrega o config.yml sem reiniciar o servidor (Admin).
+    usage: /authreload
+    permission: nomepermanente.admin
+permissions:
+  nomepermanente.admin:
+    description: Permite resetar nomes/senhas e recarregar o plugin.
+    default: op

@@ -1,0 +1,66 @@
+# Configuracao do NomePermanente v2.0 (Auth + Nome Permanente)
+auth:
+  senha-minima: 4
+  senha-maxima: 32
+  exigir-login: true
+
+nome:
+  tamanho-minimo: 3
+  tamanho-maximo: 16
+  # Regex de caracteres permitidos (padrao: letras com acento, numeros, _ e espaco)
+  regex-permitido: "^[\\p{L}0-9_ ]+$"
+  # Impede que dois jogadores escolham exatamente o mesmo nome (ignorando maiusculas/minusculas)
+  bloquear-duplicados: true
+
+# Todas as mensagens sao personalizaveis (use & para cores). Depois de editar, rode /authreload
+mensagens:
+  # --- Autenticacao ---
+  titulo-registrar: "&eCrie sua senha"
+  subtitulo-registrar: "&7Use: &f/registrar <senha> <senha>"
+  aviso-registrar: "&ePrimeira vez aqui! Registre-se com &f/registrar <senha> <senha>&e para continuar."
+  titulo-login: "&eFaça login"
+  subtitulo-login: "&7Use: &f/login <senha>"
+  aviso-login: "&eBem-vindo de volta! Use &f/login <senha>&e para continuar."
+  ja-registrado: "&cVocê já possui conta! Use &f/login <senha>&c."
+  nao-registrado: "&cVocê ainda não se registrou! Use &f/registrar <senha> <senha>&c."
+  ja-logado: "&aVocê já está autenticado!"
+  uso-registrar: "&cUse: &f/registrar <senha> <senha>"
+  uso-login: "&cUse: &f/login <senha>"
+  senhas-diferentes: "&cAs senhas não coincidem! Digite a mesma senha duas vezes."
+  senha-tamanho: "&cA senha precisa ter entre &f%min%&c e &f%max%&c caracteres."
+  senha-incorreta: "&cSenha incorreta! Tente novamente com &f/login <senha>&c."
+  registro-sucesso: "&aConta registrada com sucesso!"
+  login-sucesso: "&aLogin efetuado! Bom jogo!"
+  comando-bloqueado-auth: "&cVocê precisa fazer login ou se registrar antes de usar comandos ou o chat."
+
+  # --- Escolha de nome (confirmacao tripla) ---
+  titulo-escolher: "&eEscolha um nome para continuar"
+  subtitulo-escolher: "&7Use o comando: &f/nome <SeuNome>"
+  aviso-nome: "&eAgora escolha seu nome permanente com &f/nome <SeuNome>&e."
+  ja-possui-nome: "&cVocê já escolheu seu nome permanente (&f%nome%&c) e não pode alterá-lo."
+  uso-nome: "&cUse: &f/nome <SeuNome>"
+  tamanho-invalido: "&cO nome precisa ter entre &f%min%&c e &f%max%&c caracteres."
+  caracteres-invalidos: "&cUse apenas letras, números, espaços ou underline (_)."
+  nome-em-uso: "&cO nome &f\"%nome%\"&c já está sendo usado por outro jogador. Escolha outro."
+
+  # Etapa 2 (tem certeza?)
+  etapa1-texto: "&eVocê escolheu o nome &f\"%nome%\"&e. Deseja prosseguir?"
+  etapa1-sim: "&a&l[SIM, QUERO ESSE]"
+  etapa1-sim-hover: "&aClique para ir para a confirmação final"
+  etapa1-nao: "&c&l[ESCOLHER OUTRO]"
+  etapa1-nao-hover: "&cClique para digitar outro nome"
+
+  # Etapa 3 (confirmacao final permanente)
+  etapa2-texto: "&c&lATENÇÃO! &eEssa troca é &c&lPERMANENTE&e! Tem certeza absoluta que quer usar &f\"%nome%\"&e para sempre?"
+  botao-confirmar: "&a&l[CONFIRMAR]"
+  botao-confirmar-hover: "&aClique para salvar \"%nome%\" permanentemente"
+  botao-negar: "&c&l[NEGAR]"
+  botao-negar-hover: "&cClique para cancelar e escolher outro nome"
+
+  sucesso-chat: "&aNome permanente definido como &f%nome%&a! Bom jogo!"
+  sucesso-titulo: "&aNome definido!"
+  sucesso-subtitulo: "&f%nome%"
+  negado-chat: "&cEscolha cancelada. Digite &f/nome <SeuNome>&c novamente para continuar."
+  sem-pendente: "&cVocê não tem nenhum nome aguardando confirmação. Use &f/nome <SeuNome>&c."
+  comando-bloqueado-nome: "&cEscolha um nome para continuar usando &f/nome <SeuNome>&c."
+  precisa-login-antes-nome: "&cPrimeiro faça &f/registrar&c ou &f/login&c para depois escolher seu nome."
